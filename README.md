@@ -18,7 +18,7 @@ I'm also the founder of ZHEZGUYS, my school's FIRST LEGO League robotics team.
       <p><a href="https://inkscope-kz.vercel.app/en/scan?sample=rent&snow=0">Live demo</a> · <a href="https://github.com/eldarqwerty/Inkscope">Code</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://citymind-omega.vercel.app"><img src="https://raw.githubusercontent.com/eldarqwerty/CityMind/HEAD/docs/screenshots/city-en.webp" alt="CityMind 3D city with a river and bridges"></a>
+      <a href="https://citymind-omega.vercel.app"><img src="https://raw.githubusercontent.com/eldarqwerty/CityMind/HEAD/docs/screenshots/home-winter.webp" alt="CityMind front page over the city in winter"></a>
       <h3>CityMind</h3>
       <p>Run a 3D city for four years and face an election. A council of AI agents debates each plan, and the server replays every move before a score counts.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Three.js</code> <code>LangGraph</code></p>
