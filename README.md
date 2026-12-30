@@ -11,7 +11,7 @@ I'm also the founder of ZHEZGUYS, my school's FIRST LEGO League robotics team.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://inkscope-kz.vercel.app/en/scan?sample=rent&snow=0"><img src="https://raw.githubusercontent.com/eldarqwerty/Inkscope/HEAD/docs/rent-en.png" alt="Inkscope report on a sample lease"></a>
+      <a href="https://inkscope-kz.vercel.app/en"><img src="https://raw.githubusercontent.com/eldarqwerty/Inkscope/HEAD/docs/home-en.png" alt="Inkscope home page: spot risky terms before you sign"></a>
       <h3>Inkscope</h3>
       <p>Checks leases, job contracts and microloans against Kazakhstan law before you sign. The AI finds the clauses; ordinary code verifies the quotes and does the maths.</p>
       <p><code>React</code> <code>Express</code> <code>Supabase</code> <code>Workers AI</code></p>
